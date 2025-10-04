@@ -1,6 +1,6 @@
 #  Data Jobs Dashboard with PowerBI
 
-![Dashboard Page 1](/Images/Page%201;%20Project%201.png)
+![Dashboard Page 1](/images/Page%201.png)
 
 ## INTRODUCTION
 
@@ -23,13 +23,13 @@ This dashboard is designed for data **Job Seekers and Career Transitioners** to 
 
     ### PAGE 1: High-Level Market View
 
-    ![Dashboard Page 1](/Images/Page%201;%20Project%201.png)
+    ![Dashboard Page 1](/images/Page%201.png)
 
 This Page showcases key KPIs like Total Job Count, Median Salaries, Top Job Titles to give a breif view of what's actually happening in the job market.
 
  ### PAGE 2: Job Title Drill Through
 
-![Dashboard Page 1](/Images/Page%202;%20Project%201.png)
+![Dashboard Page 1](/images/Page%202.png)
 
 This is the deep-dive page. In this page you can drill through to view the specific details for single job title, including the WFH Status, Salary Ranges, Top Hiring Platforms ,and a whole global map view to get to know about the job locations.
 
